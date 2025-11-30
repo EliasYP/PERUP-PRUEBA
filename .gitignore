@@ -1,0 +1,22 @@
+# Acme Engagements Project
+# Ignore common Salesforce/SFDX files
+.sfdx/
+.sf/
+*.log
+logs/
+
+# VS Code
+.vscode/
+
+# Local config
+config/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Node (if using npm for LWC testing)
+node_modules/
+
+# Scratch org snapshots
+*.snapshot

@@ -1,0 +1,18 @@
+.slds-box {
+    background-color: #f3f3f3;
+    border-radius: 0.25rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.slds-text-heading_medium {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0176d3;
+}
+
+.slds-notify_toast {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+}
